@@ -43,9 +43,9 @@ const PORTFOLIO_DATA = {
     "Data Viz (Plotly)"
   ],
   links: {
-    github: "https://github.com/your-username",
-    linkedin: "https://linkedin.com/in/your-profile",
-    email: "mailto:your-email@example.com"
+    github: "https://github.com/settings/profile",
+    linkedin: "https://www.linkedin.com/in/vijay-adithya-75000431a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    email: "vijayadithya609@gmail.com"
   }
 };
 
